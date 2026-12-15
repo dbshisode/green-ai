@@ -1,0 +1,411 @@
+{
+ "routes": {
+  "admissions": "Admissions Office",
+  "examinations": "Controller of Examinations",
+  "finance": "Accounts & Purchase",
+  "grievance": "Student Grievance Cell",
+  "hr": "HR / Establishment"
+ },
+ "documents": [
+  {
+   "id": "D001",
+   "subject": "[LEAVE-FORM] Casual leave application – Vikram Singh",
+   "sender": "hrms-noreply@college.edu.in",
+   "body": "Leave type: Casual leave\nFrom: 5 Jan 2027  To: 27 Jan 2027\nDepartment: Mechanical\nReason: family function\nAlternate arrangement: classes handled by a colleague.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D002",
+   "subject": "[LEAVE-FORM] Casual leave application – Meera Nair",
+   "sender": "hrms-noreply@college.edu.in",
+   "body": "Leave type: Casual leave\nFrom: 4 Jan 2027  To: 26 Jan 2027\nDepartment: Mechanical\nReason: medical appointment\nAlternate arrangement: classes handled by a colleague.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D003",
+   "subject": "[LEAVE-FORM] Casual leave application – Priya Sharma",
+   "sender": "hrms-noreply@college.edu.in",
+   "body": "Leave type: Casual leave\nFrom: 3 Jan 2027  To: 27 Jan 2027\nDepartment: Chemical\nReason: family function\nAlternate arrangement: classes handled by a colleague.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D004",
+   "subject": "[LEAVE-FORM] Casual leave application – Rahul Verma",
+   "sender": "hrms-noreply@college.edu.in",
+   "body": "Leave type: Casual leave\nFrom: 3 Jan 2027  To: 27 Jan 2027\nDepartment: Mechanical\nReason: family function\nAlternate arrangement: classes handled by a colleague.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D005",
+   "subject": "[LEAVE-FORM] Casual leave application – Rahul Verma",
+   "sender": "hrms-noreply@college.edu.in",
+   "body": "Leave type: Casual leave\nFrom: 19 Jan 2027  To: 21 Jan 2027\nDepartment: Chemical\nReason: family function\nAlternate arrangement: classes handled by a colleague.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D006",
+   "subject": "[PO-REQ] Purchase requisition for lab chairs",
+   "sender": "erp-noreply@college.edu.in",
+   "body": "Requisition no: PR-1763\nDepartment: CSE\nEstimated cost: Rs 163,000\nBudget head: Lab equipment\nThree quotations attached. Request approval from the purchase committee.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D007",
+   "subject": "[PO-REQ] Purchase requisition for 3D printer filament",
+   "sender": "erp-noreply@college.edu.in",
+   "body": "Requisition no: PR-3363\nDepartment: Civil\nEstimated cost: Rs 307,000\nBudget head: Lab equipment\nThree quotations attached. Request approval from the purchase committee.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D008",
+   "subject": "[PO-REQ] Purchase requisition for printer toner",
+   "sender": "erp-noreply@college.edu.in",
+   "body": "Requisition no: PR-3961\nDepartment: Civil\nEstimated cost: Rs 312,000\nBudget head: Lab equipment\nThree quotations attached. Request approval from the purchase committee.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D009",
+   "subject": "[PO-REQ] Purchase requisition for network switches",
+   "sender": "erp-noreply@college.edu.in",
+   "body": "Requisition no: PR-4078\nDepartment: MBA\nEstimated cost: Rs 64,000\nBudget head: Lab equipment\nThree quotations attached. Request approval from the purchase committee.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D010",
+   "subject": "[PO-REQ] Purchase requisition for network switches",
+   "sender": "erp-noreply@college.edu.in",
+   "body": "Requisition no: PR-2028\nDepartment: Mechanical\nEstimated cost: Rs 331,000\nBudget head: Lab equipment\nThree quotations attached. Request approval from the purchase committee.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D011",
+   "subject": "[EXAM-REVAL] Revaluation request – Thermodynamics",
+   "sender": "exam-portal@college.edu.in",
+   "body": "Student: Rohan Kulkarni\nRegister no: 21813451\nSemester: 7\nMarks awarded: 34/100\nFee paid online. Request revaluation of the answer script.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D012",
+   "subject": "[EXAM-REVAL] Revaluation request – Data Structures",
+   "sender": "exam-portal@college.edu.in",
+   "body": "Student: Rohan Kulkarni\nRegister no: 21714006\nSemester: 6\nMarks awarded: 33/100\nFee paid online. Request revaluation of the answer script.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D013",
+   "subject": "[EXAM-REVAL] Revaluation request – Data Structures",
+   "sender": "exam-portal@college.edu.in",
+   "body": "Student: Rahul Verma\nRegister no: 21932967\nSemester: 4\nMarks awarded: 39/100\nFee paid online. Request revaluation of the answer script.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D014",
+   "subject": "[EXAM-REVAL] Revaluation request – Thermodynamics",
+   "sender": "exam-portal@college.edu.in",
+   "body": "Student: Arjun Mehta\nRegister no: 21702326\nSemester: 5\nMarks awarded: 36/100\nFee paid online. Request revaluation of the answer script.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D015",
+   "subject": "[ADM-ENQ] Admission enquiry – B.Tech IT",
+   "sender": "website-forms@college.edu.in",
+   "body": "Name: Vikram Singh\nJEE / state CET rank: 63829\nQuery: Please share the fee structure, hostel availability and last year's closing rank for B.Tech EEE.",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D016",
+   "subject": "[ADM-ENQ] Admission enquiry – B.Tech Civil",
+   "sender": "website-forms@college.edu.in",
+   "body": "Name: Arjun Mehta\nJEE / state CET rank: 72100\nQuery: Please share the fee structure, hostel availability and last year's closing rank for B.Tech Chemical.",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D017",
+   "subject": "[ADM-ENQ] Admission enquiry – B.Tech CSE",
+   "sender": "website-forms@college.edu.in",
+   "body": "Name: Vikram Singh\nJEE / state CET rank: 24920\nQuery: Please share the fee structure, hostel availability and last year's closing rank for B.Tech IT.",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D018",
+   "subject": "[ADM-ENQ] Admission enquiry – B.Tech Chemical",
+   "sender": "website-forms@college.edu.in",
+   "body": "Name: Priya Sharma\nJEE / state CET rank: 15173\nQuery: Please share the fee structure, hostel availability and last year's closing rank for B.Tech MBA.",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D019",
+   "subject": "Request for duplicate hall ticket",
+   "sender": "student@example.in",
+   "body": "I lost my hall ticket for the end-semester exams starting Monday. Can the exam section issue a duplicate? My register number is 21CS0457.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D020",
+   "subject": "Clarification on supplementary exam dates",
+   "sender": "student@example.in",
+   "body": "When will the timetable for supplementary exams of the odd semester be published? I have two backlogs to clear.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D021",
+   "subject": "Marks not updated on portal",
+   "sender": "student@example.in",
+   "body": "My internal assessment marks for Fluid Mechanics are still showing absent although I wrote the test on 12 November.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D022",
+   "subject": "Moderation of question paper",
+   "sender": "faculty@example.in",
+   "body": "Please find attached the question paper for Design of Machine Elements for moderation before printing.",
+   "label": "examinations",
+   "ambiguous": false
+  },
+  {
+   "id": "D023",
+   "subject": "Spot admission under management quota",
+   "sender": "parent@example.in",
+   "body": "My daughter scored 92% in Class 12 PCM. Are there seats left in the management quota for CSE this year?",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D024",
+   "subject": "Lateral entry admission documents",
+   "sender": "student@example.in",
+   "body": "I am a diploma holder joining B.Tech second year through lateral entry. Which original certificates must I submit at the time of reporting?",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D025",
+   "subject": "Transfer certificate for migration",
+   "sender": "parent@example.in",
+   "body": "We are moving to another state. Kindly let us know the procedure to obtain the migration and transfer certificate for my son who has just been admitted.",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D026",
+   "subject": "NRI quota fee details",
+   "sender": "parent@example.in",
+   "body": "Please share the fee structure for NRI quota admission in the MBA programme for 2027.",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D027",
+   "subject": "Reimbursement of conference registration",
+   "sender": "faculty@example.in",
+   "body": "I presented a paper at an IEEE conference in Bengaluru. Please process reimbursement of the Rs 8,500 registration fee; receipts attached.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D028",
+   "subject": "TA bill for external examiner duty",
+   "sender": "faculty@example.in",
+   "body": "Submitting my travel allowance bill for serving as external examiner at an affiliated college on 3 and 4 December.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D029",
+   "subject": "Scholarship amount not credited",
+   "sender": "student@example.in",
+   "body": "My post-matric scholarship for this year has not been credited to my bank account although the portal shows it as sanctioned.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D030",
+   "subject": "Refund of caution deposit",
+   "sender": "alumni@example.in",
+   "body": "I graduated in May 2026. Kindly refund my hostel caution deposit of Rs 10,000 to the bank account given below.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D031",
+   "subject": "Annual maintenance contract renewal",
+   "sender": "vendor@example.in",
+   "body": "The AMC for your campus UPS systems expires on 31 December. Please find our renewal quotation attached.",
+   "label": "finance",
+   "ambiguous": false
+  },
+  {
+   "id": "D032",
+   "subject": "Harassment by seniors in hostel",
+   "sender": "student@example.in",
+   "body": "For the past two weeks some seniors in Block C have been forcing first-year students to do their chores late at night. We are scared to report this openly.",
+   "label": "grievance",
+   "ambiguous": false
+  },
+  {
+   "id": "D033",
+   "subject": "Unfair treatment in lab evaluation",
+   "sender": "student@example.in",
+   "body": "Our lab instructor gives lower marks to students who ask questions. Several of us feel this is unfair and want it reviewed confidentially.",
+   "label": "grievance",
+   "ambiguous": false
+  },
+  {
+   "id": "D034",
+   "subject": "Poor quality of hostel food",
+   "sender": "student@example.in",
+   "body": "Many students have fallen ill after hostel dinners this week. We have complained to the mess in charge but nothing has changed.",
+   "label": "grievance",
+   "ambiguous": false
+  },
+  {
+   "id": "D035",
+   "subject": "Ragging incident report",
+   "sender": "parent@example.in",
+   "body": "My son told us he was ragged on his second day in the hostel. We want strict action and assurance of his safety.",
+   "label": "grievance",
+   "ambiguous": false
+  },
+  {
+   "id": "D036",
+   "subject": "Accessibility issue for wheelchair users",
+   "sender": "student@example.in",
+   "body": "The new academic block has no ramp at the side entrance and the lift has been broken for a month, so I cannot attend classes on the second floor.",
+   "label": "grievance",
+   "ambiguous": false
+  },
+  {
+   "id": "D037",
+   "subject": "Maternity leave application",
+   "sender": "faculty@example.in",
+   "body": "I would like to apply for maternity leave from 1 February 2027 for 26 weeks as per the rules. Medical certificate attached.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D038",
+   "subject": "Request for experience certificate",
+   "sender": "faculty@example.in",
+   "body": "I am relieving from the institute on 31 December. Kindly issue my experience certificate and relieving order.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D039",
+   "subject": "Application for faculty position",
+   "sender": "applicant@example.in",
+   "body": "Please consider my application for Assistant Professor in ECE. I hold a PhD from NIT Trichy and have five SCI publications.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D040",
+   "subject": "Change of branch request",
+   "sender": "student@example.in",
+   "body": "I am in first-year Civil and want to apply for a change of branch to CSE based on my first-year CGPA. What is the process?",
+   "label": "admissions",
+   "ambiguous": false
+  },
+  {
+   "id": "D041",
+   "subject": "Increment not reflected in salary",
+   "sender": "faculty@example.in",
+   "body": "My annual increment due in July has not been reflected in the November salary slip.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D042",
+   "subject": "Deputation for FDP",
+   "sender": "faculty@example.in",
+   "body": "Requesting on-duty permission to attend a one-week AICTE ATAL faculty development programme at IIT Madras next month.",
+   "label": "hr",
+   "ambiguous": false
+  },
+  {
+   "id": "D043",
+   "subject": "Fee paid twice for exam registration",
+   "sender": "student@example.in",
+   "body": "The payment gateway charged me twice for end-semester exam registration. Please refund the extra Rs 1,800.",
+   "label": "finance",
+   "ambiguous": true
+  },
+  {
+   "id": "D044",
+   "subject": "Exam scheduled on religious holiday",
+   "sender": "student@example.in",
+   "body": "The Data Structures exam is scheduled on a major festival day. Many of us cannot attend; we feel this is unfair to us and request rescheduling.",
+   "label": "examinations",
+   "ambiguous": true
+  },
+  {
+   "id": "D045",
+   "subject": "Delay in salary of contract staff",
+   "sender": "staff@example.in",
+   "body": "Contract lab assistants have not received salary for two months. We have raised this many times with no response and request intervention.",
+   "label": "grievance",
+   "ambiguous": true
+  },
+  {
+   "id": "D046",
+   "subject": "Hostel fee waiver for economically weaker student",
+   "sender": "student@example.in",
+   "body": "My father lost his job this year. I request a waiver or instalment option for the hostel fee so I can continue my studies.",
+   "label": "finance",
+   "ambiguous": true
+  },
+  {
+   "id": "D047",
+   "subject": "Admission cancelled without notice",
+   "sender": "parent@example.in",
+   "body": "My daughter's provisional admission was cancelled without any notice even though we submitted all documents on time. We demand an explanation.",
+   "label": "grievance",
+   "ambiguous": true
+  },
+  {
+   "id": "D048",
+   "subject": "Answer script evaluated by wrong examiner",
+   "sender": "faculty@example.in",
+   "body": "It appears the Thermodynamics scripts of section B were evaluated by an examiner from another subject. Please investigate before results are declared.",
+   "label": "examinations",
+   "ambiguous": true
+  },
+  {
+   "id": "D049",
+   "subject": "Leave to appear for PhD viva",
+   "sender": "faculty@example.in",
+   "body": "I need two days of special leave to defend my PhD thesis at Anna University and request that it not be counted as casual leave.",
+   "label": "hr",
+   "ambiguous": true
+  },
+  {
+   "id": "D050",
+   "subject": "Bonafide certificate for education loan",
+   "sender": "student@example.in",
+   "body": "Please issue a bonafide certificate with the fee structure so I can apply for an education loan from SBI.",
+   "label": "admissions",
+   "ambiguous": true
+  }
+ ]
+}

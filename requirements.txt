@@ -1,0 +1,10 @@
+# For running notebooks/green_ai_demo.ipynb outside Google Colab (NVIDIA GPU required).
+# Colab already provides everything except codecarbon, which the notebook installs itself.
+torch
+transformers
+accelerate
+pandas
+codecarbon
+jupyter
+# Optional: only needed when LOAD_LARGE_IN_4BIT = True
+# bitsandbytes

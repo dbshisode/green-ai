@@ -1,0 +1,22 @@
+# GitHub Pages settings. Enable Pages under Settings → Pages → "Deploy from a branch" → main / (root).
+title: "From Applied AI to Green AI"
+description: "Building Intelligent, Efficient and Sustainable AI Systems: a faculty development program session"
+theme: jekyll-theme-cayman
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Files that stay in the repository but are not turned into web pages
+exclude:
+  - README.md
+  - requirements.txt
+  - .gitignore
+
+# All of these are standard GitHub Pages plugins; listed so local builds match
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+  - jekyll-github-metadata

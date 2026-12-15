@@ -5,7 +5,7 @@ title: Home
 
 *Energy-Efficient and Resource-Aware Intelligence in the Age of AI Agents*
 
-Material for a 60 to 90 minute session in a faculty development program on the theme **From Digital Transformation to the AI Revolution**. It contains a slide presentation you can read on your own, a full lecture plan for presenters, and a hands-on demo that compares a conventional AI pipeline with a resource-aware one, measuring accuracy, time, model calls, tokens, energy and CO2e.
+Material for a 60 to 90 minute session in a faculty development program on the theme **From Digital Transformation to the AI Revolution**. It contains a slide presentation you can read on your own, and a hands-on demo that compares a conventional AI pipeline with a resource-aware one, measuring accuracy, time, model calls, tokens, energy and CO2e.
 
 {% assign branch = site.github.source.branch | default: "main" %}
 {% assign repo = site.github.repository_nwo %}
@@ -13,7 +13,6 @@ Material for a 60 to 90 minute session in a faculty development program on the t
 ## Start here
 
 - **[Read the presentation](slides.html)**: 22 self-explanatory slides covering the whole course, from applied AI and agents to Green AI, with the measured demo results. Works on phones too.
-- **[Read the lecture plan](docs/lecture-plan.html)**: flow, talking points, tables, discussion questions and closing.
 - **[Open the demo in Google Colab](https://colab.research.google.com/github/{{ repo }}/blob/{{ branch }}/notebooks/green_ai_demo.ipynb)**: then choose *Runtime → Change runtime type → T4 GPU* and *Runtime → Run all* (about 15 to 25 minutes).
 - [View the notebook on GitHub]({{ site.github.repository_url }}/blob/{{ branch }}/notebooks/green_ai_demo.ipynb)
 - Download the [sample documents](data/university_documents_50.json) or the [measured results](results/green_ai_demo_results.json) (JSON).
@@ -28,7 +27,7 @@ Material for a 60 to 90 minute session in a faculty development program on the t
 6. Green agentic AI: intelligence with responsibility
 7. The future: sustainable AI innovation
 
-Followed by a practical demonstration and a closing.
+Practical demonstration and a closing.
 
 ## The demo
 

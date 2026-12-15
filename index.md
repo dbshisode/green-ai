@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Home
+title: Green AI
 ---
 
 *Energy-Efficient and Resource-Aware Intelligence in the Age of AI Agents*
 
-Material for a 60 to 90 minute session in a faculty development program on the theme **From Digital Transformation to the AI Revolution**. It contains a slide presentation you can read on your own, and a hands-on demo that compares a conventional AI pipeline with a resource-aware one, measuring accuracy, time, model calls, tokens, energy and CO2e.
+90 minute session in a faculty development program on the theme **From Digital Transformation to the AI Revolution**. It contains a slide presentation you can read on your own, and a hands-on demo that compares a conventional AI pipeline with a resource-aware one, measuring accuracy, time, model calls, tokens, energy and CO2e.
 
 {% assign branch = site.github.source.branch | default: "main" %}
 {% assign repo = site.github.repository_nwo %}

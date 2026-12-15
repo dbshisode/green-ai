@@ -3,12 +3,13 @@
 **Building Intelligent, Efficient and Sustainable AI Systems**
 *Energy-Efficient and Resource-Aware Intelligence in the Age of AI Agents*
 
-Material for a 60 to 90 minute session in a faculty development program on the theme **From Digital Transformation to the AI Revolution**. It contains the lecture plan and a hands-on demo that compares a conventional AI pipeline with a resource-aware one, measuring accuracy, time, model calls, tokens, energy and CO2e.
+Material for a 60 to 90 minute session in a faculty development program on the theme **From Digital Transformation to the AI Revolution**. It contains a slide presentation for self-study, the lecture plan and a hands-on demo that compares a conventional AI pipeline with a resource-aware one, measuring accuracy, time, model calls, tokens, energy and CO2e.
 
 ## Repository contents
 
 | Path | What it is |
 |------|------------|
+| [`slides.html`](slides.html) | The presentation: 22 self-explanatory slides for reading on your own (opens in any browser; on the website at `/slides.html`) |
 | [`docs/lecture-plan.md`](docs/lecture-plan.md) | Full lecture plan: flow, talking points, tables, discussion questions, closing |
 | [`notebooks/green_ai_demo.ipynb`](notebooks/green_ai_demo.ipynb) | Runnable Green AI demo (Google Colab, T4 GPU) |
 | [`data/university_documents_50.json`](data/university_documents_50.json) | The 50 synthetic university documents used by the demo (also embedded in the notebook) |

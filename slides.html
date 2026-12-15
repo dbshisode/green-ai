@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Applied AI to Green AI · Slides</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#0C1F15;font-family:'Inter',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:24px;align-items:center;justify-content:space-between;padding:12px 20px;background:#0C1F15;color:#C3D6C8;font-size:15px}
+.bar a{color:#8ED6A0}
+.deck{max-width:1200px;margin:0 auto;padding:16px 16px 64px;display:flex;flex-direction:column;gap:20px}
+.frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+.frame>section{position:absolute;top:0;left:0;width:1920px;height:1080px;transform-origin:0 0}
+.frame>section aside{display:none}
+.num{position:absolute;right:12px;bottom:8px;font-size:13px;color:#7F9A88;z-index:2}
+@media (max-width:640px){.bar .hint{display:none}}
+@media print{.bar{display:none}body{background:#fff}.deck{max-width:none;padding:0;gap:0}.frame{border-radius:0;box-shadow:none;break-after:page}}
+:root{--dark:#12301F;--light:#F5F8F2;--alt:#E3ECDD;--green:#1E7A4A;--mint:#8ED6A0;--warm:#A9520E;--ink:#12301F;--body:#3E5747;--card:#FDFEFC;--line:#D3DFCC}
+section{background:var(--light);color:var(--ink);font-family:'Inter',Arial,sans-serif;padding:128px;box-sizing:border-box;display:flex;flex-direction:column;gap:40px}
+section.alt{background:var(--alt)}
+section.dark{background:var(--dark);color:#EEF4EC}
+section.accent{background:#1E6B43;color:#F5F8F2}
+section h1,section h2,section h3{font-family:'Space Grotesk',Arial,sans-serif;margin:0;color:var(--ink)}
+section h1{font-size:96px;line-height:1.05;font-weight:700}
+section h2{font-size:64px;line-height:1.1;font-weight:700}
+section h3{font-size:36px;line-height:1.2;font-weight:700}
+section p{font-size:32px;line-height:1.4;margin:0;color:var(--body)}
+section li{font-size:30px;line-height:1.4;color:var(--body)}
+.head{display:flex;flex-direction:column;gap:16px}
+section .eyebrow{font-size:24px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+section .lead{font-size:36px;line-height:1.4;color:var(--body);max-width:1500px}
+section .small{font-size:24px;line-height:1.4}
+section .note{font-size:24px;line-height:1.4;color:#5A7063}
+.dark h1,.dark h2,.dark h3,.accent h1,.accent h2,.accent h3{color:#F5F8F2}
+.dark p,.dark li{color:#C3D6C8}
+.accent p{color:#E4F1E7}
+.dark .eyebrow{color:var(--mint)}
+.accent .eyebrow{color:#CDEFD6}
+.grid{display:grid;gap:24px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:1fr 1fr 1fr}
+.g4{grid-template-columns:1fr 1fr 1fr 1fr}
+.g5{grid-template-columns:repeat(5,1fr)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:28px 32px;display:flex;flex-direction:column;gap:10px}
+.alt .card{background:#F8FBF6;border-color:#CBD9C3}
+.dark .card{background:#1B4230;border-color:#2B5A42}
+.card p{font-size:28px}
+.dense .card p{font-size:24px}
+section .mid{font-size:28px}
+.card .ex{font-size:26px;font-style:italic;color:var(--green)}
+.dark .card p{color:#C3D6C8}
+.tag{font-size:26px;font-weight:700;color:var(--green)}
+.tag.warm{color:var(--warm)}
+.dark .tag{color:var(--mint)}
+.rows{display:flex;flex-direction:column;gap:28px}
+.row{display:flex;gap:28px;align-items:center}
+.badge{flex:none;width:60px;height:60px;border-radius:30px;background:var(--green);color:#F5F8F2;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',Arial,sans-serif;font-size:28px;font-weight:700}
+.badge.warm{background:var(--warm)}
+.dark .badge{background:var(--mint);color:var(--dark)}
+.callout{background:var(--dark);border-radius:20px;padding:28px 36px}
+.callout p{color:#EEF4EC;font-size:30px}
+.callout b{color:var(--mint)}
+.card .stat,.stat{font-family:'Space Grotesk',Arial,sans-serif;font-size:96px;font-weight:700;line-height:1;color:var(--green)}
+.dark .card .stat{color:var(--mint)}
+.big{font-size:44px;line-height:1.3}
+table{border-collapse:collapse;width:100%}
+th,td{font-size:28px;line-height:1.35;text-align:left;padding:14px 24px;border-bottom:2px solid var(--line);color:var(--body)}
+th{font-weight:700;color:var(--ink);background:var(--alt)}
+td.k{font-weight:700;color:var(--ink);width:34%}
+td.n,th.n{text-align:right}
+td.good{color:var(--green);font-weight:700}
+td.bad{color:var(--warm);font-weight:700}
+.spacer{flex:1}
+.cols{display:flex;gap:48px;align-items:stretch}
+.cols>div{flex:1}
+.step{display:flex;gap:20px;align-items:flex-start}
+.step .badge{width:48px;height:48px;font-size:24px}
+.card .step p{font-size:26px;padding-top:6px}
+.formula{font-family:'Space Grotesk',Arial,sans-serif;font-size:72px;line-height:1.15;font-weight:700;color:#F5F8F2;margin:0}
+.formula span{color:var(--mint)}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:#5A7063;margin:0}
+.card .warmstat{color:var(--warm)}
+
+</style>
+</head>
+<body>
+<div class="bar"><span><b style="color:#F5F8F2">From Applied AI to Green AI</b><span class="hint"> · 22 slides · scroll to read, or use ← → keys</span></span><span><a href="./">Course home</a> · <a href="docs/lecture-plan.html">Lecture plan</a></span></div>
+<div class="deck" id="deck">
+<section id="cover" class="dark" style="justify-content:center">
+<p class="eyebrow">Faculty development program · From digital transformation to the AI revolution</p>
+<h1>From Applied AI<br>to Green AI</h1>
+<p class="big" style="color:#EEF4EC">Building intelligent, efficient and sustainable AI systems</p>
+<p>Energy-efficient and resource-aware intelligence in the age of AI agents</p>
+</section>
+<section id="intro">
+<div class="head">
+<p class="eyebrow">About this deck</p>
+<h2>AI is moving from answering questions to doing work. That work has a real cost.</h2>
+</div>
+<div class="rows">
+<div class="row"><div class="badge">1</div><p>What applied AI and AI agents are, and how they differ from a chatbot</p></div>
+<div class="row"><div class="badge">2</div><p>What AI really consumes: energy, water, hardware and compute</p></div>
+<div class="row"><div class="badge">3</div><p>Six engineering strategies that make AI more efficient</p></div>
+<div class="row"><div class="badge">4</div><p>How to design resource-aware agents, and how to measure them</p></div>
+<div class="row"><div class="badge">5</div><p>A measured demo: the same accuracy with about 45% less energy, and why</p></div>
+</div>
+</section>
+<section id="levels">
+<div class="head">
+<p class="eyebrow">Part 1 · Applied AI</p>
+<h2>AI is no longer just a chatbot</h2>
+</div>
+<p class="lead">We have moved from asking AI questions to building systems that use AI to solve real problems. Applied AI works at four levels, each doing more of the work itself.</p>
+<div class="grid g4">
+<div class="card"><p class="tag">Level 1</p><h3>Generative AI</h3><p>Creates content: drafts text, summarises documents, writes code.</p></div>
+<div class="card"><p class="tag">Level 2</p><h3>Predictive AI</h3><p>Learns from data to forecast demand, predict outcomes and spot anomalies.</p></div>
+<div class="card"><p class="tag">Level 3</p><h3>Decision-support AI</h3><p>Analyses information and recommends what to do next.</p></div>
+<div class="card"><p class="tag">Level 4</p><h3>Operational AI</h3><p>Automates processes and runs business workflows end to end.</p></div>
+</div>
+</section>
+<section id="agents" class="alt">
+<div class="head">
+<p class="eyebrow">Part 1 · AI agents</p>
+<h2>From answering to acting: AI agents</h2>
+</div>
+<p>An assistant replies to a prompt. An agent pursues a goal: it plans steps, uses tools and checks its own progress. Six parts make that possible.</p>
+<div class="grid g3">
+<div class="card"><h3>Planner</h3><p>Breaks a goal into steps.</p></div>
+<div class="card"><h3>Executor</h3><p>Carries out each step.</p></div>
+<div class="card"><h3>Memory and retrieval</h3><p>Brings in the context a step needs.</p></div>
+<div class="card"><h3>Tools</h3><p>Connect to other systems: search, databases, email, code.</p></div>
+<div class="card"><h3>Guardrails</h3><p>Enforce rules, limits and constraints.</p></div>
+<div class="card"><h3>Orchestration</h3><p>Coordinates several agents working together.</p></div>
+</div>
+<div class="callout"><p><b>Every extra agent, model call, reasoning loop and tool call uses resources.</b> A poorly designed agent can use far more than a carefully designed workflow.</p></div>
+</section>
+<section id="footprint">
+<div class="head">
+<p class="eyebrow">Part 2 · The hidden cost of intelligence</p>
+<h2>AI has a physical footprint</h2>
+</div>
+<p class="lead">We meet AI through a screen, but every answer is computed on real machines in real buildings. It draws on four kinds of resource.</p>
+<div class="grid g4">
+<div class="card"><p class="tag warm">Energy</p><p>GPUs, CPUs, servers, storage and networks all run on electricity.</p></div>
+<div class="card"><p class="tag warm">Water</p><p>Cooling data centres can need a lot of water, depending on the cooling technology and location.</p></div>
+<div class="card"><p class="tag warm">Hardware</p><p>Chips and servers need materials, manufacturing and transport, and must eventually be disposed of.</p></div>
+<div class="card"><p class="tag warm">Compute</p><p>Training, every use of a model, repeated calls and wasteful workflows all take computing capacity.</p></div>
+</div>
+</section>
+<section id="inference" class="alt">
+<div class="head">
+<p class="eyebrow">Part 2 · The hidden cost of intelligence</p>
+<h2>Training happens once. Inference happens every time.</h2>
+</div>
+<div class="grid g2">
+<div class="card"><p class="tag">Training</p><h3>Building the model</h3><p>The resources used to develop and train a model. A large cost, but paid once per model, usually by the model’s developer.</p></div>
+<div class="card"><p class="tag warm">Inference</p><h3>Using the model</h3><p>The resources used every time someone asks a question, summarises a file or runs an agent step. Small per request, but repeated millions or billions of times.</p></div>
+</div>
+<div class="callout"><p>AI sustainability is not only about the energy needed to train a model. It is also about the <b>cumulative cost of inference</b>, and that is the part every application designer controls.</p></div>
+</section>
+<section id="terms">
+<div class="head">
+<p class="eyebrow">Part 2 · Key terms</p>
+<h2>Three related ideas that are easy to mix up</h2>
+</div>
+<div class="grid g3">
+<div class="card"><h3>Green AI</h3><p>Developing and using AI with computing and environmental efficiency as explicit goals.</p><p class="ex">Focus: AI’s own footprint</p></div>
+<div class="card"><h3>AI for Green</h3><p>Using AI to help the environment: energy efficiency, climate models, smart grids, agriculture and monitoring.</p><p class="ex">Focus: AI as a tool for the planet</p></div>
+<div class="card"><h3>Sustainable AI</h3><p>Weighing the environmental, social and economic effects of AI across its whole lifecycle.</p><p class="ex">Focus: the full picture</p></div>
+</div>
+<p>This deck is mostly about <b>Green AI</b>: making the AI we build use fewer resources. Part 7 returns to AI for Green.</p>
+</section>
+<section id="question" class="accent" style="justify-content:center">
+<p class="eyebrow">Part 3 · Green AI</p>
+<h1>Do we always need the biggest model to solve the problem?</h1>
+<p class="big">Much of AI development assumes bigger is better. Green AI looks for the smallest system that does the job well.</p>
+</section>
+<section id="strategies" class="dense">
+<div class="head">
+<p class="eyebrow">Part 3 · Green AI</p>
+<h2>Six ways to make AI more efficient</h2>
+</div>
+<div class="grid g3">
+<div class="card"><h3>1 · Smaller models</h3><p>Use small or task-specific models when a large frontier model isn’t needed.</p><p class="ex">e.g. a simple document classifier</p></div>
+<div class="card"><h3>2 · Model optimisation</h3><p>Quantisation, pruning and distillation cut memory and computation.</p><p class="ex">e.g. running a quantised model</p></div>
+<div class="card"><h3>3 · Edge AI</h3><p>Process data where it is generated instead of sending every request to the cloud.</p><p class="ex">e.g. quality inspection on a factory camera</p></div>
+<div class="card"><h3>4 · Model routing</h3><p>Match the model to the difficulty of the task.</p><p class="ex">e.g. small model to classify, large model to reason, plain code to calculate</p></div>
+<div class="card"><h3>5 · Retrieval and caching</h3><p>Retrieve only relevant passages and reuse earlier answers.</p><p class="ex">e.g. RAG instead of resending a whole knowledge base</p></div>
+<div class="card"><h3>6 · Greener infrastructure</h3><p>Better server use, efficient cooling, smart scheduling, low-carbon power.</p><p class="ex">e.g. run flexible jobs when the grid is cleaner</p></div>
+</div>
+</section>
+<section id="compare" class="alt">
+<div class="head">
+<p class="eyebrow">Part 4 · Green agentic AI</p>
+<h2>Same task, two designs</h2>
+</div>
+<p>The task: <b>analyse 100 documents and prepare a report.</b></p>
+<div class="grid g2">
+<div class="card"><p class="tag warm">Design A · resource-hungry agent</p>
+<ul style="margin:0;padding-left:32px">
+<li>Sends all 100 documents to a large model</li>
+<li>Runs many reasoning loops</li>
+<li>Processes the same information again and again</li>
+<li>Uses several agents even for simple steps</li>
+</ul></div>
+<div class="card"><p class="tag">Design B · resource-aware agent</p>
+<ul style="margin:0;padding-left:32px">
+<li>Filters with metadata and simple rules first</li>
+<li>Retrieves only the relevant sections</li>
+<li>Uses a small model to extract and classify</li>
+<li>Escalates only hard cases to a larger model</li>
+<li>Stops once quality criteria are met</li>
+</ul></div>
+</div>
+<p>Both can produce the same report. Design B can do it with far less computation.</p>
+</section>
+<section id="principles">
+<div class="head">
+<p class="eyebrow">Part 4 · Green agentic AI</p>
+<h2>Six principles for resource-aware agents</h2>
+</div>
+<p>Classic agent design asks: <i>can the agent do the task?</i> Green agentic AI adds: <i>can it do the task with the least necessary resources, while still meeting quality and reliability needs?</i></p>
+<table>
+<tr><th>Principle</th><th>What it means in practice</th></tr>
+<tr><td class="k">Right-sized intelligence</td><td>Use the smallest model that can do the job</td></tr>
+<tr><td class="k">Minimal reasoning</td><td>Avoid reasoning loops that add nothing</td></tr>
+<tr><td class="k">Selective orchestration</td><td>Create an agent only when it has a clear purpose</td></tr>
+<tr><td class="k">Context efficiency</td><td>Retrieve only the information a step needs</td></tr>
+<tr><td class="k">Reuse</td><td>Cache results and reuse them</td></tr>
+<tr><td class="k">Controlled execution</td><td>Set budgets, limits and stopping conditions</td></tr>
+</table>
+</section>
+<section id="budget" class="alt">
+<div class="head">
+<p class="eyebrow">Part 4 · Green agentic AI</p>
+<h2>Give every agent a compute budget</h2>
+</div>
+<p class="lead">A project has a budget for money and time. An agent can have one for computation, so resource use becomes a design decision, not an afterthought.</p>
+<div class="grid g5">
+<div class="card"><h3>Model calls</h3><p>A maximum number of calls per task</p></div>
+<div class="card"><h3>Tokens</h3><p>A maximum token budget</p></div>
+<div class="card"><h3>Time</h3><p>A maximum run time</p></div>
+<div class="card"><h3>Handoffs</h3><p>A cap on agent-to-agent handoffs</p></div>
+<div class="card"><h3>Escalation</h3><p>Rules for when spending more is justified</p></div>
+</div>
+</section>
+<section id="measure">
+<div class="head">
+<p class="eyebrow">Part 5 · Measuring Green AI</p>
+<h2>Faster or cheaper is not automatically greener</h2>
+</div>
+<p>Measure resource use alongside performance. These six metrics show whether a system is really efficient.</p>
+<table>
+<tr><th>Metric</th><th>What it tells you</th></tr>
+<tr><td class="k">Energy per task</td><td>Electricity needed to complete one task</td></tr>
+<tr><td class="k">Carbon per task</td><td>The greenhouse gas emissions linked to that energy</td></tr>
+<tr><td class="k">Tokens per successful task</td><td>How much model work the workflow needs</td></tr>
+<tr><td class="k">Model utilisation</td><td>How well the available compute is used</td></tr>
+<tr><td class="k">Water usage</td><td>Water linked to data-centre operations</td></tr>
+<tr><td class="k">Quality per unit of compute</td><td>How much useful intelligence you get for the resources used</td></tr>
+</table>
+</section>
+<section id="formula" class="dark">
+<div class="head">
+<p class="eyebrow">Part 5 · Measuring Green AI</p>
+<p class="formula">AI efficiency = <span>useful work completed</span> ÷ resources consumed</p>
+</div>
+<p>The aim is not to use as little computing as possible. It is to get the most useful results for a given budget, without giving up quality, safety or reliability.</p>
+<div class="grid g3">
+<div class="card"><h3>Efficiency</h3><p>Doing the same work with fewer resources.</p></div>
+<div class="card"><h3>Sufficiency</h3><p>Asking whether all that computation is needed at all.</p></div>
+<div class="card"><h3>Sustainability</h3><p>Counting the total impact across the lifecycle.</p></div>
+</div>
+<p><b style="color:#F5F8F2">Watch for the rebound effect:</b> when AI becomes much cheaper, people use much more of it, and total consumption can still rise.</p>
+</section>
+<section id="demo">
+<div class="head">
+<p class="eyebrow">Part 6 · A measured demo</p>
+<h2>The test: sorting a university’s mail</h2>
+</div>
+<p class="mid">A university office must <b>classify</b> incoming documents into five categories (admissions, examinations, finance, grievance, HR), <b>summarise</b> each one and <b>route</b> it. We ran the same 50 synthetic documents through two pipelines.</p>
+<div class="grid g2">
+<div class="card"><p class="tag warm">Version 1 · conventional</p>
+<div class="step"><div class="badge warm">1</div><p>Send every whole document to the larger model (Qwen2.5-3B-Instruct).</p></div>
+<div class="step"><div class="badge warm">2</div><p>Ask it to classify and summarise.</p></div>
+<div class="step"><div class="badge warm">3</div><p>Repeat for all 50 documents.</p></div>
+</div>
+<div class="card"><p class="tag">Version 2 · resource-aware</p>
+<div class="step"><div class="badge">1</div><p>Rules read the subject line of structured forms (such as [LEAVE-FORM]) and route them with no model call.</p></div>
+<div class="step"><div class="badge">2</div><p>A small model (Qwen2.5-0.5B-Instruct) handles the rest.</p></div>
+<div class="step"><div class="badge">3</div><p>If its confidence is below 0.80, the larger model takes over.</p></div>
+</div>
+</div>
+<p class="note">Run on a Tesla T4 GPU in Google Colab. Energy and CO2e estimated with CodeCarbon using India’s grid carbon intensity.</p>
+</section>
+<section id="results" class="dark">
+<div class="head">
+<p class="eyebrow">Part 6 · Results</p>
+<h2>Same accuracy, about 45% less energy</h2>
+</div>
+<div class="grid g4">
+<div class="card"><p class="stat">92%</p><h3>Accuracy</h3><p>In both versions, on all 50 documents</p></div>
+<div class="card"><p class="stat">−45%</p><h3>Energy</h3><p>1.50 Wh down to 0.82 Wh, with CO2e down by the same share</p></div>
+<div class="card"><p class="stat">−45%</p><h3>Time</h3><p>67.1 s down to 37.2 s</p></div>
+<div class="card"><p class="stat">−36%</p><h3>Large-model calls</h3><p>50 down to 32</p></div>
+</div>
+<p class="small">Measured run on a Tesla T4 GPU, 8 Dec 2026, confidence threshold 0.80. Figures vary between runs and hardware.</p>
+</section>
+<section id="fulltable">
+<div class="head">
+<p class="eyebrow">Part 6 · Results</p>
+<h2>The full comparison</h2>
+</div>
+<table>
+<tr><th>Metric</th><th class="n">Version 1 conventional</th><th class="n">Version 2 resource-aware</th><th class="n">Change</th></tr>
+<tr><td class="k">Accuracy</td><td class="n">92.0%</td><td class="n">92.0%</td><td class="n">no change</td></tr>
+<tr><td class="k">Accuracy on ambiguous documents</td><td class="n">62.5%</td><td class="n">62.5%</td><td class="n">no change</td></tr>
+<tr><td class="k">Processing time</td><td class="n">67.1 s</td><td class="n">37.2 s</td><td class="n good">−44.6%</td></tr>
+<tr><td class="k">Large-model calls</td><td class="n">50</td><td class="n">32</td><td class="n good">−36.0%</td></tr>
+<tr><td class="k">Small-model calls</td><td class="n">0</td><td class="n">32</td><td class="n">+32</td></tr>
+<tr><td class="k">Tokens (in + out)</td><td class="n">11,843</td><td class="n">12,943</td><td class="n bad">+9.3%, more</td></tr>
+<tr><td class="k">Energy</td><td class="n">1.501 Wh</td><td class="n">0.822 Wh</td><td class="n good">−45.2%</td></tr>
+<tr><td class="k">CO2e</td><td class="n">1.006 g</td><td class="n">0.551 g</td><td class="n good">−45.2%</td></tr>
+</table>
+<p class="note">Source: results/green_ai_demo_results.json in the course repository.</p>
+</section>
+<section id="honest" class="alt">
+<div class="head">
+<p class="eyebrow">Part 6 · What the result really shows</p>
+<h2>The savings came from the rules, not the small model</h2>
+</div>
+<div class="grid g3">
+<div class="card"><p class="stat">18</p><h3>handled by rules</h3><p>Structured forms were routed from their subject line, with no model call at all.</p></div>
+<div class="card"><p class="stat warmstat">32</p><h3>escalated</h3><p>Every document the small model saw went on to the large model: its confidence never reached 0.80.</p></div>
+<div class="card"><p class="stat warmstat">+9%</p><h3>more tokens</h3><p>Escalated documents were read by both models, so total tokens rose even as energy fell.</p></div>
+</div>
+<div class="callout"><p><b>Lesson: the cheapest model call is the one you don’t make.</b> A small model only saves resources if it is confident enough to finish the job. Try a lower threshold or a stronger small model in the notebook, and watch accuracy and energy trade off.</p></div>
+</section>
+<section id="aiforgreen">
+<div class="head">
+<p class="eyebrow">Part 7 · The other side of Green AI</p>
+<h2>AI can also help the world use fewer resources</h2>
+</div>
+<div class="grid g3">
+<div class="card"><h3>Smart grids</h3><p>Predict demand and balance renewable energy.</p></div>
+<div class="card"><h3>Precision agriculture</h3><p>Cut water, fertiliser and pesticide use.</p></div>
+<div class="card"><h3>Climate modelling</h3><p>Improve environmental predictions.</p></div>
+<div class="card"><h3>Smart buildings</h3><p>Optimise heating, cooling and electricity.</p></div>
+<div class="card"><h3>Industrial optimisation</h3><p>Reduce waste and improve manufacturing efficiency.</p></div>
+<div class="card"><h3>Environmental monitoring</h3><p>Detect deforestation, pollution and ecosystem change.</p></div>
+</div>
+<div class="callout"><p>Build AI that <b>consumes fewer resources</b>, and use AI to help the world <b>consume fewer resources</b>.</p></div>
+</section>
+<section id="universities" class="alt">
+<div class="head">
+<p class="eyebrow">Part 7 · For universities and faculty</p>
+<h2>Five opportunities for academic institutions</h2>
+</div>
+<div class="rows">
+<div class="row"><div class="badge">1</div><p><b>Green AI research:</b> efficient algorithms, smaller models and sustainable computing.</p></div>
+<div class="row"><div class="badge">2</div><p><b>AI literacy:</b> teach students to use AI responsibly, not only how to use AI tools.</p></div>
+<div class="row"><div class="badge">3</div><p><b>Resource-aware development:</b> include energy and compute efficiency in software and AI courses.</p></div>
+<div class="row"><div class="badge">4</div><p><b>Responsible AI policies:</b> privacy, bias, security, environmental impact and accountability.</p></div>
+<div class="row"><div class="badge">5</div><p><b>Applied AI projects:</b> practical solutions to real problems, with measurable outcomes.</p></div>
+</div>
+<div class="callout"><p><b>A question to reflect on:</b> if students learn to build AI applications, should they also understand what those applications cost in computing and environmental terms?</p></div>
+</section>
+<section id="takeaways">
+<div class="head">
+<p class="eyebrow">Summary</p>
+<h2>Five takeaways</h2>
+</div>
+<div class="rows" style="gap:28px">
+<div class="row"><div class="badge">1</div><p class="big" style="color:#12301F">Build smarter, not necessarily bigger.</p></div>
+<div class="row"><div class="badge">2</div><p class="big" style="color:#12301F">Use the right model for the right problem.</p></div>
+<div class="row"><div class="badge">3</div><p class="big" style="color:#12301F">Make AI agents resource-aware.</p></div>
+<div class="row"><div class="badge">4</div><p class="big" style="color:#12301F">Measure intelligence alongside efficiency.</p></div>
+<div class="row"><div class="badge">5</div><p class="big" style="color:#12301F">Design AI for sustainable human progress.</p></div>
+</div>
+</section>
+<section id="closing" class="dark" style="justify-content:center">
+<h2>“The future of AI should not be measured only by how intelligent our systems become, but also by how responsibly we build and operate them.”</h2>
+<p class="big">The next great challenge isn’t just building more powerful AI. It is building AI that is accessible, affordable, responsible and sustainable.</p>
+<p class="mid">Try the demo yourself: notebooks/green_ai_demo.ipynb in the course repository runs in Google Colab on a free T4 GPU.</p>
+</section>
+</div>
+<script>
+const deck=document.getElementById('deck');
+[...deck.querySelectorAll(':scope>section')].forEach((s,i,a)=>{const f=document.createElement('div');f.className='frame';f.id='slide-'+(i+1);s.replaceWith(f);f.appendChild(s);const n=document.createElement('div');n.className='num';n.textContent=(i+1)+' / '+a.length;f.appendChild(n);});
+const frames=[...deck.querySelectorAll('.frame')];
+function fit(){frames.forEach(f=>{f.firstElementChild.style.transform='scale('+(f.clientWidth/1920)+')';});}
+addEventListener('resize',fit);fit();document.fonts&&document.fonts.ready.then(fit);
+function cur(){let b=0,m=1e9;frames.forEach((f,i)=>{const d=Math.abs(f.getBoundingClientRect().top-60);if(d<m){m=d;b=i;}});return b;}
+addEventListener('keydown',e=>{let k=e.key,i=cur();if(k==='ArrowRight'||k==='PageDown'||k===' '){i=Math.min(i+1,frames.length-1);}else if(k==='ArrowLeft'||k==='PageUp'){i=Math.max(i-1,0);}else return;e.preventDefault();frames[i].scrollIntoView({behavior:'smooth',block:'center'});});
+</script>
+</body>
+</html>
